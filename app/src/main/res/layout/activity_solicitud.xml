@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+  <TextView
+      android:id="@+id/lblEstacion"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Estación:"
+      android:textStyle="bold"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintStart_toStartOf="parent"/>
+
+  <EditText
+      android:id="@+id/etEstacion"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:hint="Nombre de la estación"
+      app:layout_constraintTop_toTopOf="@id/lblEstacion"
+      app:layout_constraintStart_toEndOf="@id/lblEstacion"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginStart="8dp"/>
+
+  <EditText
+      android:id="@+id/etTipoCombustible"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:hint="Tipo de combustible (Extra, Corriente, Diesel)"
+      app:layout_constraintTop_toBottomOf="@id/lblEstacion"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginTop="16dp"/>
+
+  <EditText
+      android:id="@+id/etCantidad"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:hint="Cantidad (Galones)"
+      android:inputType="numberDecimal"
+      app:layout_constraintTop_toBottomOf="@id/etTipoCombustible"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginTop="16dp"/>
+
+  <EditText
+      android:id="@+id/etObservaciones"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:hint="Observaciones adicionales"
+      android:gravity="top"
+      android:inputType="textMultiLine"
+      app:layout_constraintTop_toBottomOf="@id/etCantidad"
+      app:layout_constraintBottom_toTopOf="@id/btnEnviarSolicitud"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginTop="16dp"/>
+
+  <Button
+      android:id="@+id/btnEnviarSolicitud"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:text="Enviar Solicitud"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      android:layout_marginBottom="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
